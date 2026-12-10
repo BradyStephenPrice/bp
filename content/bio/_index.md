@@ -2,6 +2,7 @@
 Title: Biography
 description: Biography of Brady Price with years of growing knowledge and other tech topics.
 tags: ["Biography"]
+Date: 2026-10-17
 ---
 ![Brady Price](bradyprice_pic.jpg#small)
 
