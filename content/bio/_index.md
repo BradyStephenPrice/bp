@@ -8,7 +8,7 @@ Date: 2026-10-17
 
 # BRADY PRICE
 
-### Agricultural Scientist | Plant–Microbe Interaction Researcher | Biological Nutrient Systems Developer | Agricultural Biotechnology Innovator
+### Agricultural Scientist | Plant–Microbe Researcher | Biological Nutrient Systems Developer | Agricultural Biotechnology Innovator
 
 ## Professional Research Profile
 
