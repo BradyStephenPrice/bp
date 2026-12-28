@@ -167,7 +167,7 @@ By connecting biological research with commercial-scale implementation, his obje
 
 His long-term research interests are directed toward biologically integrated agricultural systems, microbial nutrient technologies, sustainable crop production, and the application of emerging biological knowledge to the next generation of precision agriculture.
 
-
+{{< button href="/bio/short-bio/" >}}Short Bio{{< /button >}}
 
 ### Check out my projects through the years 
 
