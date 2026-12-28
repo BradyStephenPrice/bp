@@ -5,7 +5,7 @@ slug: "short-bio"
 build:
   list: never
 ---
-
+![Brady Price](bradyprice_pic.jpg#small)
 # BRADY PRICE
 
 ### Agricultural Scientist | Plant–Microbe Interaction Researcher | Biological Systems Developer
