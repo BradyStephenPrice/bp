@@ -14,7 +14,6 @@ Soak rice with warm water for one hour then drain water and half dry the rice in
 ![alt text](7B20C9E1-79BB-4383-84C4-776F0D817D98_1_105_c.jpeg)
 ![alt text](9C5DCEEB-3794-4C13-8250-FEF96C8AB42F_1_105_c.jpeg)
 ![alt text](97D1AF04-10F7-4AA3-8E65-165E2E10B0B6_1_105_c.jpeg)
-![alt text](2075010F-0E35-4A56-9E97-4B97AFF05BE9_1_105_c.jpeg)
 ![alt text](18251913-ED59-4934-9DA4-3256754BCF00_1_105_c.jpeg)
 ![alt text](BE903E79-B015-4B8B-89BF-4B150E3DDA9C_1_105_c.jpeg)
 ![alt text](4802AA93-9EB4-4F51-B774-0789045C8C4C_1_105_c.jpeg)
