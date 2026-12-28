@@ -6,7 +6,7 @@ Date: 2026-10-17
 ---
 ![Brady Price](bradyprice_pic.jpg#small)
 
-# {{< read-aloud >}}BRADY PRICE {#brady-price}
+# {{< read-aloud src="bio.mp3" >}}BRADY PRICE {#brady-price}
 
 ### Agricultural Scientist | Plant–Microbe Researcher | Biological Nutrient Systems Developer | Agricultural Biotechnology Innovator
 
