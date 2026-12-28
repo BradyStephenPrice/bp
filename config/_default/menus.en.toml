@@ -33,9 +33,9 @@
   weight = 40
 
 [[main]]
-  name = "Fertilizers"
+  name = "Growing System"
 # parent = "Parent"
-  pageRef = "fertilizers"
+  pageRef = "growing_system"
   weight = 50
 
 #[[main]]
