@@ -107,20 +107,26 @@ His interest in integrating analytical technologies with biologically managed cu
 A central focus of Price's continuing scientific interests is the relationship between plants and their associated microbial ecosystems.
 
 His areas of interest include:
+
 **Cyanobacterial Biology and Biological Nitrogen Fixation**
 Investigating cyanobacterial contributions to biological nitrogen cycling, microbial nutrient transformations, and the potential applications of nitrogen-fixing organisms in sustainable agricultural systems.
+
 **Rhizosphere Microbiology and Rhizophagy**
 Exploring plant–microbe interactions within the rhizosphere, including emerging research into rhizophagy and proposed mechanisms through which plants interact with and obtain nutrients from associated microorganisms.
+
 **Bacillus-Associated Biological Systems**
 Investigating the functional contributions of beneficial Bacillus species to nutrient cycling, microbial competition, plant-associated microbial communities, and biologically integrated nutrient management.
+
 **Fungal Networks and Mycelial Ecology**
 Examining the contributions of fungal communities, including mycorrhizal associations, to soil structure, nutrient mobilization, plant development, and agricultural ecosystem functionality.
+
 **Biological Nutrient Fermentation**
 Developing an understanding of biologically mediated nutrient transformations, organic substrate fermentation, microbial metabolism, and their potential applications in sustainable crop production.
+
 **Plant Physiology and Secondary Metabolism**
 Evaluating how genetic potential, environmental conditions, nutrient availability, and microbial interactions influence plant growth, physiological responses, and secondary metabolite expression.
-## 8. Integrated Agricultural Research Philosophy
 
+## 8. Integrated Agricultural Research Philosophy
 Price's professional methodology is founded on the principle that successful agricultural production requires an understanding of the biological systems underlying plant development.
 
 His work integrates plant physiology, soil microbiology, microbial nutrient transformations, environmental management, genetic selection, and agricultural engineering into a unified production framework.
